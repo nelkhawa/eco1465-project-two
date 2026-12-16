@@ -1,0 +1,61 @@
+Estimand type: EstimandType.NONPARAMETRIC_ATE
+
+### Estimand : 1
+Estimand name: backdoor
+Estimand expression:
+ d                          
+────(E[cons|eligdens,treat])
+d[D]                        
+Estimand assumption 1, Unconfoundedness: If U→{D} and U→cons then P(cons|D,eligdens,treat,U) = P(cons|D,eligdens,treat)
+
+### Estimand : 2
+Estimand name: iv
+No such variable(s) found!
+
+### Estimand : 3
+Estimand name: frontdoor
+No such variable(s) found!
+
+### Estimand : 4
+Estimand name: general_adjustment
+Estimand expression:
+ d                          
+────(E[cons|hisat,eligdens])
+d[D]                        
+Estimand assumption 1, Unconfoundedness: If U→{D} and U→cons then P(cons|D,hisat,eligdens,U) = P(cons|D,hisat,eligdens)
+
+
+adjustment set: ['eligdens', 'treat']
+
+*** Causal Estimate ***
+
+## Identified estimand
+Estimand type: EstimandType.NONPARAMETRIC_ATE
+
+### Estimand : 1
+Estimand name: backdoor
+Estimand expression:
+ d                          
+────(E[cons|eligdens,treat])
+d[D]                        
+Estimand assumption 1, Unconfoundedness: If U→{D} and U→cons then P(cons|D,eligdens,treat,U) = P(cons|D,eligdens,treat)
+
+## Realized estimand
+b: cons~D+eligdens+treat
+Target units: ate
+
+## Estimate
+Mean value: 162.00927746615753
+p-value: [0.01150838]
+
+
+Refute: Add a random common cause
+Estimated effect:162.00927746615753
+New effect:161.96385944139598
+p value:0.92
+
+
+Refute: Use a Placebo Treatment
+Estimated effect:162.00927746615753
+New effect:-14.017938837636565
+p value:0.4118394968718213
