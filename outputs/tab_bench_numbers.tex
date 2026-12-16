@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{The Benchmark Exercise: design and key numbers}
+\label{tab:tab_bench_numbers}
+\begin{tabular}{ll}
+\toprule
+Quantity & Value \\
+\midrule
+Selection variable C & nstudents \\
+gamma, alpha, seed & 1.0, 0.0, 1465 \\
+Full sample N (treated, control) & 4,820 (1,202, 3,618) \\
+Biased sample N (treated, control) & 2,417 (578, 1,839) \\
+Share of the full sample kept & 0.501 \\
+tau\_RCT, 95 percent CI & 134.5 [5.5, 267.5] \\
+Naive OLS, biased sample (SE) & 709.2 (105.2) \\
+Logit coefficient on standardized C (SE) & 1.069 (0.072) \\
+Largest IPW weight; weights above 20 & 53.9; 19 \\
+Largest normalized difference, biased; IPW weighted & 0.960; 0.120 \\
+DoWhy adjustment set & eligdens, nstudents, hisat, treat \\
+DoWhy estimate, C observed; C hidden & 229.2; 677.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

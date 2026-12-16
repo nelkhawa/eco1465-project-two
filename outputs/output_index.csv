@@ -1,0 +1,55 @@
+file,written by,becomes,exists
+egger_codebook.csv,1 data,"variable labels of the household file, for reference",True
+tab1_summary_stats,2 summary stats,Table 1,True
+tab2_outcomes_by_D,2 summary stats,Table 2,True
+tab3_owner_side_by_Zquartile,2 summary stats,Appendix Table A5,True
+fig1_Z_hist.png,2 summary stats,Figure 1,True
+fig2_hetero_preview.png,2 summary stats,Figure 3,True
+tabA1_design_cells,2 summary stats,Appendix Table A1,True
+tabA2_outcomes_by_Zquartile,2 summary stats,Appendix Table A4,True
+tabA3_any_wage_decomposition,2 summary stats,Appendix Table A6,True
+tabA4_sector_hours,2 summary stats,not used in the paper,True
+tabA5_mechanism_splits,2 summary stats,not used in the paper,True
+tabA6_summary_full,2 summary stats,not used in the paper,True
+tabA7_transfer_scale,2 summary stats,Appendix Table A2,True
+tab4_balance_key,3.1 identification,not used in the paper (Appendix Table A9 reports the full set),True
+tabA8_balance_full,3.1 identification,Appendix Table A9 and Figure 4,True
+tab4b_joint_balance.csv,3.1 identification,joint F-tests of balance (text); .tex written below,True
+fig3_balance_plot.png,3.1 identification,Figure 4,True
+tab5_attrition,3.1 identification,Appendix Table A3,True
+figA2_exposure_map.png,3.1 identification,Appendix Figure A1,True
+tab_dag_dsep.csv,3.2 DAGs,Appendix Table A10; .tex written below,True
+dowhy_dag1_noMA.txt,3.2 DAGs,"DoWhy estimand, estimate and refuters",True
+tab_dag_badcontrol.csv,3.2 DAGs,the bad control (text); .tex written below,True
+tab6_exposure_estimate,4 baseline OLS,Table 3 (specification 4 is tau_RCT),True
+fig5_cv_lasso_ridge.png,5 regularization,Appendix Figure A2,True
+fig5b_lasso_path.png,5 regularization,not used in the paper,True
+tab9_lasso_selected,5 regularization,Appendix Table A11,True
+tab9b_pds_tau,5 regularization,"text, Section 5.2",True
+tabA9_lasso_ridge_full,5 regularization,Appendix Table A12 (shares the A9 name with the importance table),True
+fig6_tree_cons.png,6 trees,Appendix Figure A3,True
+fig7_rf_importance.png,6 trees,Appendix Figure A4,True
+tabA9_rf_importance,6 trees,not used in the paper (Appendix Figure A4 plots it),True
+tab10_tree_test_mse,6 trees,Appendix Table A13,True
+fig8_meta_cate_hist.png,7 heterogeneity,Figure 7,True
+fig9_dml_cumgain.png,7 heterogeneity,Figure 8,True
+fig10_causal_forest.png,7 heterogeneity,Figures 9 and 10 (panels drawn in 7.2),True
+fig10b_cells.csv,7.2 Figure 10,numbers behind Figure 9b; .tex written below,True
+tab11_dml_linear_cate,7 heterogeneity,Appendix Table A16,True
+tab12_cf_group_effects,7 heterogeneity,Appendix Tables A18 and A19 and Figure 10,True
+tab13_het_comparison,7 heterogeneity,Table 7,True
+tab14_het_ols_splits,7 heterogeneity,Appendix Table A20,True
+tab14b_het_ols_joint.csv,7 heterogeneity,"Appendix Table A20, joint columns; .tex written below",True
+tabA10_cf_calibration,7 heterogeneity,Appendix Table A17,True
+tab_bench_table,8 benchmark,Table 6,True
+tab_bench_table_full.csv,8 benchmark,"Benchmark table with width, gap, share of bias removed, coverage; .tex written below",True
+tab_bench_balance,8 benchmark,Appendix Table A14,True
+tab_bench_logit_gamma,8 benchmark,Appendix Table A15,True
+fig_bench_overlap.png,8 benchmark,Figure 6,True
+biased_sample.csv,8 benchmark,"the biased sample, for replication",False
+numbers_bench.json,8 benchmark,every number of the Benchmark Exercise; key rows .tex written below,True
+raw_output_benchmark.txt,8 benchmark,raw statsmodels and DoWhy output,True
+tabR1_robustness,9 robustness,Appendix Table A21,True
+tabR2_market_access,9 robustness,Appendix Table A22,True
+tab_mechanism_SEM_v3.csv,10 mechanism,"Table 8, Panel A; .tex written below",True
+tab17b_goods_side,10 mechanism,"Table 8, Panel B",True
