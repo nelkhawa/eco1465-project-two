@@ -1,0 +1,61 @@
+\begin{table}
+\caption{Random-forest variable importance for endline consumption, non-recipients observed at baseline (train N = 3374, test N = 1446, 500 trees, m = 17). Impurity importance is the share of total RSS reduction from splits on the variable. Permutation importance is the drop in test R2 when it is shuffled on the test sample.}
+\label{tab:rf_importance}
+\begin{tabular}{lrrrrr}
+\toprule
+ & impurity (\% of RSS reduction) & permutation (drop in test R2) & permutation SE & rank, permutation & rank, impurity \\
+\midrule
+students & 3.141000 & 0.019000 & 0.001000 & 1 & 12 \\
+productive assets (non-ag) & 8.974000 & 0.017000 & 0.002000 & 2 & 1 \\
+adults & 2.947000 & 0.010000 & 0.001000 & 3 & 15 \\
+household size & 3.587000 & 0.009000 & 0.001000 & 4 & 6 \\
+loans & 3.046000 & 0.008000 & 0.001000 & 5 & 13 \\
+house value & 3.386000 & 0.007000 & 0.001000 & 6 & 8 \\
+total assets & 4.893000 & 0.006000 & 0.001000 & 7 & 2 \\
+farm input costs & 1.921000 & 0.006000 & 0.000000 & 8 & 24 \\
+age & 4.156000 & 0.006000 & 0.001000 & 9 & 4 \\
+loans given & 2.453000 & 0.003000 & 0.001000 & 10 & 19 \\
+eligible density & 3.644000 & 0.002000 & 0.000000 & 11 & 5 \\
+food security & 3.453000 & 0.002000 & 0.001000 & 12 & 7 \\
+land value & 3.205000 & 0.002000 & 0.000000 & 13 & 11 \\
+school-age children & 1.256000 & 0.002000 & 0.000000 & 14 & 30 \\
+children & 1.711000 & 0.002000 & 0.000000 & 15 & 26 \\
+social aspirations & 1.273000 & 0.001000 & 0.000000 & 16 & 29 \\
+electricity & 0.549000 & 0.001000 & 0.000000 & 17 & 38 \\
+wage earnings & 0.987000 & 0.001000 & 0.000000 & 18 & 34 \\
+self-efficacy & 2.103000 & 0.001000 & 0.000000 & 19 & 21 \\
+psych index & 3.369000 & 0.001000 & 0.000000 & 20 & 9 \\
+productive assets (ag) & 3.043000 & 0.001000 & 0.000000 & 21 & 14 \\
+acres owned & 2.085000 & 0.001000 & 0.000000 & 22 & 22 \\
+wage-employed & 0.245000 & 0.000000 & 0.000000 & 23 & 49 \\
+married & 0.452000 & 0.000000 & 0.000000 & 24 & 39 \\
+bank account & 0.412000 & 0.000000 & 0.000000 & 25 & 42 \\
+workers & 1.167000 & 0.000000 & 0.000000 & 26 & 31 \\
+asset aspirations & 2.405000 & 0.000000 & 0.000000 & 27 & 20 \\
+wage hours & 0.577000 & 0.000000 & 0.000000 & 28 & 37 \\
+rents out land & 0.113000 & 0.000000 & 0.000000 & 29 & 51 \\
+owns business & 0.150000 & 0.000000 & 0.000000 & 30 & 50 \\
+protein meals & 0.683000 & 0.000000 & 0.000000 & 31 & 36 \\
+ROSCA member & 0.444000 & -0.000000 & 0.000000 & 32 & 41 \\
+self-emp hours & 0.796000 & -0.000000 & 0.000000 & 33 & 35 \\
+high-saturation arm & 0.410000 & -0.000000 & 0.000000 & 34 & 43 \\
+D (high exposure) & 0.450000 & -0.000000 & 0.000000 & 35 & 40 \\
+owns land & 0.351000 & -0.000000 & 0.000000 & 36 & 47 \\
+livestock & 2.486000 & -0.000000 & 0.000000 & 37 & 18 \\
+eligible & 0.303000 & -0.000000 & 0.000000 & 38 & 48 \\
+farm hours & 2.638000 & -0.000000 & 0.000000 & 39 & 17 \\
+female & 0.383000 & -0.000000 & 0.000000 & 40 & 45 \\
+widowed & 1.052000 & -0.000000 & 0.000000 & 41 & 33 \\
+born in village & 0.362000 & -0.000000 & 0.000000 & 42 & 46 \\
+own village treated & 0.406000 & -0.000000 & 0.000000 & 43 & 44 \\
+education aspirations & 1.461000 & -0.001000 & 0.000000 & 44 & 27 \\
+business profit & 1.159000 & -0.002000 & 0.000000 & 45 & 32 \\
+business revenue & 1.317000 & -0.002000 & 0.000000 & 46 & 28 \\
+business costs & 1.779000 & -0.002000 & 0.001000 & 47 & 25 \\
+market access & 3.335000 & -0.002000 & 0.000000 & 48 & 10 \\
+total income & 1.925000 & -0.003000 & 0.000000 & 49 & 23 \\
+income aspirations & 2.726000 & -0.003000 & 0.000000 & 50 & 16 \\
+years of education & 4.832000 & -0.004000 & 0.001000 & 51 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}

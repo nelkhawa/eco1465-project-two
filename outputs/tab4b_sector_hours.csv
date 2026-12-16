@@ -1,0 +1,8 @@
+"sector (hours employed, last 7 days)",eligible_control,ineligible_control,ineligible_treated,all,D1-D0 (adj),p
+agriculture / fishing,7.68,3.7,3.42,5.58,0.56 (0.64),0.383
+retail,2.07,0.89,1.6,1.65,-0.18 (0.41),0.665
+skilled trade,7.17,3.0,3.17,5.09,0.75 (0.64),0.241
+unskilled trade,3.44,3.34,3.13,3.33,0.82 (0.66),0.213
+professional,0.92,2.06,2.62,1.65,0.04 (0.46),0.936
+other,0.08,0.11,0.23,0.13,0.16 (0.11),0.14
+all non-agricultural,13.17,9.66,10.95,11.71,1.55 (1.15),0.176

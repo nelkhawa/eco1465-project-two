@@ -1,0 +1,5 @@
+,Estimate,SE,p
+Mean forecast (ATE from the scores),147.919,73.119,0.043
+Differential forecast (1 = calibrated heterogeneity),1.152,0.523,0.027
+"Bottom quartile of out-of-bag tau, mean score",-105.828,141.96,0.456
+Top minus bottom quartile,431.101,226.978,0.058

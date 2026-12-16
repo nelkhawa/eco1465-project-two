@@ -1,0 +1,9 @@
+conditioning_set,blocks_all_backdoor_paths,descendants_of_D_in_set,satisfies_backdoor_criterion
+nothing,False,none,False
+S,False,none,False
+"S, T",False,none,False
+"S, T, G",True,none,True
+"S, T, G, A",True,none,True
+"S, T, G, E, X1, X2, X3",True,none,True
+"S, T, G, W (equilibrium wage and hours)",True,W,False
+"S, T, G, V (endline village outcomes)",True,V,False

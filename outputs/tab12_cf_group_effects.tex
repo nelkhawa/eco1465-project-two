@@ -1,0 +1,174 @@
+\begin{table}
+\caption{Causal forest group effects, full experimental sample (non-recipients with the outcome observed; N in the table), D = 1 if Z > 0.655. Estimator: CausalForestDML with X = market access, wage-employed at baseline, agricultural productive assets, number of students, non-agricultural productive assets, W = the other 45 features; outcome model LightGBM (300 trees, depth 3), treatment model logit on the saturation arm and own-village treatment; 5 cross-fitting folds with villages kept inside one fold; 500 honest trees, minimum leaf 50, 40 percent subsample, seed 1465. Group effect = mean of the doubly robust score in the group; difference rows regress the score on the group dummy; village-clustered 95 percent CIs. Last row per outcome: partial F of all split dummies together, then each joint slope.}
+\label{tab:cf_groups}
+\begin{tabular}{lllrrrrrrr}
+\toprule
+outcome & split & group & N & effect & se & ci\_lo & ci\_hi & forest\_tau\_mean & p \\
+\midrule
+Consumption & mkt\_hi & Market access above median & 2409 & 390.137000 & 104.224000 & 185.859000 & 594.416000 & 201.746000 &  \\
+Consumption & mkt\_hi & Market access below median & 2411 & -94.099000 & 101.754000 & -293.536000 & 105.339000 & 23.894000 &  \\
+Consumption & mkt\_hi & Difference (Market access above median minus Market access below median) & 4820 & 484.236000 & 145.659000 & 198.745000 & 769.727000 &  & 0.001000 \\
+Consumption & emp\_bl & Wage-employed at baseline & 1326 & 130.468000 & 120.109000 & -104.946000 & 365.881000 & 118.687000 &  \\
+Consumption & emp\_bl & Not wage-employed & 3494 & 154.542000 & 88.463000 & -18.845000 & 327.929000 & 110.542000 &  \\
+Consumption & emp\_bl & Difference (Wage-employed at baseline minus Not wage-employed) & 4820 & -24.074000 & 145.171000 & -308.609000 & 260.460000 &  & 0.868000 \\
+Consumption & elig\_ctrl & Eligible, control village & 2373 & 213.740000 & 94.697000 & 28.134000 & 399.346000 & 109.638000 &  \\
+Consumption & elig\_ctrl & Ineligible & 2447 & 84.088000 & 115.217000 & -141.738000 & 309.914000 & 115.833000 &  \\
+Consumption & elig\_ctrl & Difference (Eligible, control village minus Ineligible) & 4820 & 129.652000 & 151.070000 & -166.446000 & 425.750000 &  & 0.391000 \\
+Consumption & inel\_trt & Ineligible, treated village & 1233 & 253.012000 & 162.583000 & -65.651000 & 571.674000 & 122.811000 &  \\
+Consumption & inel\_trt & Other non-recipients & 3587 & 111.794000 & 81.735000 & -48.407000 & 271.995000 & 109.336000 &  \\
+Consumption & inel\_trt & Difference (Ineligible, treated village minus Other non-recipients) & 4820 & 141.217000 & 181.972000 & -215.448000 & 497.882000 &  & 0.438000 \\
+Consumption & stu\_hi & Students above median (2 or more) & 2395 & 356.385000 & 127.349000 & 106.781000 & 605.989000 & 144.547000 &  \\
+Consumption & stu\_hi & Students at or below median & 2425 & -57.968000 & 86.030000 & -226.587000 & 110.651000 & 81.412000 &  \\
+Consumption & stu\_hi & Difference (Students above median (2 or more) minus Students at or below median) & 4820 & 414.353000 & 159.325000 & 102.076000 & 726.630000 &  & 0.009000 \\
+Consumption & hh\_hi & Household size above median & 2142 & 287.292000 & 128.580000 & 35.275000 & 539.308000 & 140.633000 &  \\
+Consumption & hh\_hi & Household size at or below median & 2678 & 36.442000 & 114.019000 & -187.036000 & 259.919000 & 90.508000 &  \\
+Consumption & hh\_hi & Difference (Household size above median minus Household size at or below median) & 4820 & 250.850000 & 192.313000 & -126.083000 & 627.783000 &  & 0.192000 \\
+Consumption & pa\_hi & Non-ag productive assets above 75 PPP & 2235 & 115.487000 & 130.451000 & -140.198000 & 371.172000 & 140.887000 &  \\
+Consumption & pa\_hi & Non-ag productive assets at or below 75 & 2585 & 175.960000 & 114.037000 & -47.553000 & 399.472000 & 88.484000 &  \\
+Consumption & pa\_hi & Difference (Non-ag productive assets above 75 PPP minus Non-ag productive assets at or below 75) & 4820 & -60.473000 & 194.720000 & -442.123000 & 321.178000 &  & 0.756000 \\
+Consumption & age\_hi & Respondent over 60 & 1213 & 122.056000 & 155.501000 & -182.726000 & 426.838000 & 87.478000 &  \\
+Consumption & age\_hi & Respondent 60 or under & 3607 & 156.616000 & 87.431000 & -14.748000 & 327.981000 & 121.293000 &  \\
+Consumption & age\_hi & Difference (Respondent over 60 minus Respondent 60 or under) & 4820 & -34.560000 & 183.857000 & -394.920000 & 325.800000 &  & 0.851000 \\
+Consumption & agprod\_hi & Farm capital above median & 2408 & 83.336000 & 140.110000 & -191.280000 & 357.952000 & 115.432000 &  \\
+Consumption & agprod\_hi & Farm capital at or below median & 2412 & 212.395000 & 95.209000 & 25.786000 & 399.004000 & 110.139000 &  \\
+Consumption & agprod\_hi & Difference (Farm capital above median minus Farm capital at or below median) & 4820 & -129.059000 & 188.766000 & -499.040000 & 240.922000 &  & 0.494000 \\
+Consumption & assets\_hi & Total assets above median & 2406 & 48.441000 & 125.243000 & -197.036000 & 293.917000 & 124.959000 &  \\
+Consumption & assets\_hi & Total assets at or below median & 2414 & 247.068000 & 93.260000 & 64.278000 & 429.857000 & 100.648000 &  \\
+Consumption & assets\_hi & Difference (Total assets above median minus Total assets at or below median) & 4820 & -198.627000 & 164.334000 & -520.722000 & 123.468000 &  & 0.227000 \\
+Consumption & joint & All split dummies in one regression, partial F (p) & 4820 &  &  &  &  &  & 0.036000 \\
+Consumption & joint & Joint slope, mkt\_hi & 4820 & 473.938000 & 142.782000 & 194.086000 & 753.790000 &  & 0.001000 \\
+Consumption & joint & Joint slope, emp\_bl & 4820 & -95.201000 & 153.753000 & -396.556000 & 206.154000 &  & 0.536000 \\
+Consumption & joint & Joint slope, elig\_ctrl & 4820 & 313.204000 & 215.384000 & -108.949000 & 735.358000 &  & 0.146000 \\
+Consumption & joint & Joint slope, inel\_trt & 4820 & 312.262000 & 226.261000 & -131.210000 & 755.734000 &  & 0.168000 \\
+Consumption & joint & Joint slope, stu\_hi & 4820 & 507.912000 & 272.905000 & -26.982000 & 1042.807000 &  & 0.063000 \\
+Consumption & joint & Joint slope, hh\_hi & 4820 & -44.000000 & 301.101000 & -634.157000 & 546.158000 &  & 0.884000 \\
+Consumption & joint & Joint slope, pa\_hi & 4820 & 2.097000 & 235.347000 & -459.183000 & 463.377000 &  & 0.993000 \\
+Consumption & joint & Joint slope, age\_hi & 4820 & 123.226000 & 195.993000 & -260.921000 & 507.372000 &  & 0.530000 \\
+Consumption & joint & Joint slope, agprod\_hi & 4820 & -36.520000 & 229.459000 & -486.260000 & 413.219000 &  & 0.874000 \\
+Consumption & joint & Joint slope, assets\_hi & 4820 & -212.961000 & 243.323000 & -689.874000 & 263.953000 &  & 0.381000 \\
+Consumption per capita & mkt\_hi & Market access above median & 2409 & 40.422000 & 41.192000 & -40.315000 & 121.159000 & 34.739000 &  \\
+Consumption per capita & mkt\_hi & Market access below median & 2411 & -27.030000 & 43.084000 & -111.475000 & 57.416000 & -7.707000 &  \\
+Consumption per capita & mkt\_hi & Difference (Market access above median minus Market access below median) & 4820 & 67.452000 & 59.608000 & -49.380000 & 184.283000 &  & 0.258000 \\
+Consumption per capita & emp\_bl & Wage-employed at baseline & 1326 & 37.111000 & 43.383000 & -47.920000 & 122.143000 & 22.414000 &  \\
+Consumption per capita & emp\_bl & Not wage-employed & 3494 & -4.866000 & 36.147000 & -75.714000 & 65.982000 & 10.127000 &  \\
+Consumption per capita & emp\_bl & Difference (Wage-employed at baseline minus Not wage-employed) & 4820 & 41.978000 & 53.708000 & -63.289000 & 147.245000 &  & 0.434000 \\
+Consumption per capita & elig\_ctrl & Eligible, control village & 2373 & 45.329000 & 42.332000 & -37.642000 & 128.300000 & 15.207000 &  \\
+Consumption per capita & elig\_ctrl & Ineligible & 2447 & -30.796000 & 41.586000 & -112.304000 & 50.712000 & 11.859000 &  \\
+Consumption per capita & elig\_ctrl & Difference (Eligible, control village minus Ineligible) & 4820 & 76.125000 & 58.943000 & -39.402000 & 191.653000 &  & 0.197000 \\
+Consumption per capita & inel\_trt & Ineligible, treated village & 1233 & 11.080000 & 66.537000 & -119.332000 & 141.492000 & 13.959000 &  \\
+Consumption per capita & inel\_trt & Other non-recipients & 3587 & 5.170000 & 32.935000 & -59.383000 & 69.723000 & 13.352000 &  \\
+Consumption per capita & inel\_trt & Difference (Ineligible, treated village minus Other non-recipients) & 4820 & 5.910000 & 74.242000 & -139.605000 & 151.424000 &  & 0.937000 \\
+Consumption per capita & stu\_hi & Students above median (2 or more) & 2395 & 89.514000 & 37.563000 & 15.891000 & 163.137000 & 27.176000 &  \\
+Consumption per capita & stu\_hi & Students at or below median & 2425 & -75.125000 & 41.310000 & -156.093000 & 5.842000 & 0.008000 &  \\
+Consumption per capita & stu\_hi & Difference (Students above median (2 or more) minus Students at or below median) & 4820 & 164.640000 & 51.928000 & 62.860000 & 266.419000 &  & 0.002000 \\
+Consumption per capita & hh\_hi & Household size above median & 2142 & 49.304000 & 31.954000 & -13.326000 & 111.934000 & 23.931000 &  \\
+Consumption per capita & hh\_hi & Household size at or below median & 2678 & -27.409000 & 45.163000 & -115.929000 & 61.110000 & 5.170000 &  \\
+Consumption per capita & hh\_hi & Difference (Household size above median minus Household size at or below median) & 4820 & 76.714000 & 53.174000 & -27.508000 & 180.935000 &  & 0.149000 \\
+Consumption per capita & pa\_hi & Non-ag productive assets above 75 PPP & 2235 & -42.437000 & 42.370000 & -125.482000 & 40.608000 & 6.132000 &  \\
+Consumption per capita & pa\_hi & Non-ag productive assets at or below 75 & 2585 & 49.150000 & 47.165000 & -43.292000 & 141.593000 & 19.884000 &  \\
+Consumption per capita & pa\_hi & Difference (Non-ag productive assets above 75 PPP minus Non-ag productive assets at or below 75) & 4820 & -91.587000 & 67.564000 & -224.014000 & 40.839000 &  & 0.175000 \\
+Consumption per capita & age\_hi & Respondent over 60 & 1213 & 74.786000 & 83.478000 & -88.832000 & 238.404000 & 7.021000 &  \\
+Consumption per capita & age\_hi & Respondent 60 or under & 3607 & -16.221000 & 36.300000 & -87.369000 & 54.928000 & 15.689000 &  \\
+Consumption per capita & age\_hi & Difference (Respondent over 60 minus Respondent 60 or under) & 4820 & 91.007000 & 99.079000 & -103.187000 & 285.201000 &  & 0.358000 \\
+Consumption per capita & agprod\_hi & Farm capital above median & 2408 & 3.593000 & 44.348000 & -83.330000 & 90.515000 & 11.575000 &  \\
+Consumption per capita & agprod\_hi & Farm capital at or below median & 2412 & 9.766000 & 37.739000 & -64.202000 & 83.734000 & 15.436000 &  \\
+Consumption per capita & agprod\_hi & Difference (Farm capital above median minus Farm capital at or below median) & 4820 & -6.173000 & 56.738000 & -117.379000 & 105.032000 &  & 0.913000 \\
+Consumption per capita & assets\_hi & Total assets above median & 2406 & -36.665000 & 46.537000 & -127.877000 & 54.547000 & 8.469000 &  \\
+Consumption per capita & assets\_hi & Total assets at or below median & 2414 & 49.886000 & 35.205000 & -19.115000 & 118.887000 & 18.530000 &  \\
+Consumption per capita & assets\_hi & Difference (Total assets above median minus Total assets at or below median) & 4820 & -86.551000 & 57.053000 & -198.375000 & 25.273000 &  & 0.129000 \\
+Consumption per capita & joint & All split dummies in one regression, partial F (p) & 4820 &  &  &  &  &  & 0.007000 \\
+Consumption per capita & joint & Joint slope, mkt\_hi & 4820 & 64.878000 & 58.232000 & -49.257000 & 179.013000 &  & 0.265000 \\
+Consumption per capita & joint & Joint slope, emp\_bl & 4820 & 35.285000 & 50.999000 & -64.673000 & 135.244000 &  & 0.489000 \\
+Consumption per capita & joint & Joint slope, elig\_ctrl & 4820 & 152.358000 & 74.902000 & 5.549000 & 299.166000 &  & 0.042000 \\
+Consumption per capita & joint & Joint slope, inel\_trt & 4820 & 79.636000 & 81.726000 & -80.547000 & 239.818000 &  & 0.330000 \\
+Consumption per capita & joint & Joint slope, stu\_hi & 4820 & 243.615000 & 85.743000 & 75.558000 & 411.672000 &  & 0.004000 \\
+Consumption per capita & joint & Joint slope, hh\_hi & 4820 & -37.807000 & 71.951000 & -178.832000 & 103.217000 &  & 0.599000 \\
+Consumption per capita & joint & Joint slope, pa\_hi & 4820 & -62.334000 & 87.115000 & -233.079000 & 108.411000 &  & 0.474000 \\
+Consumption per capita & joint & Joint slope, age\_hi & 4820 & 177.915000 & 100.625000 & -19.309000 & 375.140000 &  & 0.077000 \\
+Consumption per capita & joint & Joint slope, agprod\_hi & 4820 & 69.602000 & 64.538000 & -56.893000 & 196.098000 &  & 0.281000 \\
+Consumption per capita & joint & Joint slope, assets\_hi & 4820 & -103.029000 & 91.576000 & -282.517000 & 76.460000 &  & 0.261000 \\
+Wage earnings & mkt\_hi & Market access above median & 2412 & 37.172000 & 89.593000 & -138.431000 & 212.775000 & 43.819000 &  \\
+Wage earnings & mkt\_hi & Market access below median & 2416 & 82.973000 & 81.937000 & -77.624000 & 243.571000 & 63.179000 &  \\
+Wage earnings & mkt\_hi & Difference (Market access above median minus Market access below median) & 4828 & -45.801000 & 121.411000 & -283.768000 & 192.165000 &  & 0.706000 \\
+Wage earnings & emp\_bl & Wage-employed at baseline & 1328 & 88.400000 & 85.407000 & -78.998000 & 255.798000 & 42.229000 &  \\
+Wage earnings & emp\_bl & Not wage-employed & 3500 & 49.351000 & 71.828000 & -91.432000 & 190.134000 & 57.786000 &  \\
+Wage earnings & emp\_bl & Difference (Wage-employed at baseline minus Not wage-employed) & 4828 & 39.049000 & 101.701000 & -160.285000 & 238.383000 &  & 0.701000 \\
+Wage earnings & elig\_ctrl & Eligible, control village & 2374 & 43.774000 & 47.214000 & -48.766000 & 136.314000 & 42.123000 &  \\
+Wage earnings & elig\_ctrl & Ineligible & 2454 & 75.877000 & 104.132000 & -128.221000 & 279.976000 & 64.520000 &  \\
+Wage earnings & elig\_ctrl & Difference (Eligible, control village minus Ineligible) & 4828 & -32.103000 & 108.123000 & -244.024000 & 179.818000 &  & 0.767000 \\
+Wage earnings & inel\_trt & Ineligible, treated village & 1235 & -24.092000 & 156.546000 & -330.922000 & 282.738000 & 64.778000 &  \\
+Wage earnings & inel\_trt & Other non-recipients & 3593 & 89.028000 & 61.274000 & -31.069000 & 209.124000 & 49.633000 &  \\
+Wage earnings & inel\_trt & Difference (Ineligible, treated village minus Other non-recipients) & 4828 & -113.119000 & 168.110000 & -442.616000 & 216.377000 &  & 0.501000 \\
+Wage earnings & stu\_hi & Students above median (2 or more) & 2397 & 49.176000 & 93.745000 & -134.564000 & 232.916000 & 56.092000 &  \\
+Wage earnings & stu\_hi & Students at or below median & 2431 & 70.855000 & 65.058000 & -56.658000 & 198.367000 & 50.958000 &  \\
+Wage earnings & stu\_hi & Difference (Students above median (2 or more) minus Students at or below median) & 4828 & -21.678000 & 105.996000 & -229.430000 & 186.073000 &  & 0.838000 \\
+Wage earnings & hh\_hi & Household size above median & 2144 & -34.647000 & 73.553000 & -178.811000 & 109.517000 & 56.708000 &  \\
+Wage earnings & hh\_hi & Household size at or below median & 2684 & 135.770000 & 83.980000 & -28.831000 & 300.371000 & 50.950000 &  \\
+Wage earnings & hh\_hi & Difference (Household size above median minus Household size at or below median) & 4828 & -170.417000 & 103.304000 & -372.893000 & 32.058000 &  & 0.099000 \\
+Wage earnings & pa\_hi & Non-ag productive assets above 75 PPP & 2239 & -51.521000 & 91.356000 & -230.578000 & 127.536000 & 44.096000 &  \\
+Wage earnings & pa\_hi & Non-ag productive assets at or below 75 & 2589 & 156.616000 & 74.415000 & 10.763000 & 302.468000 & 61.646000 &  \\
+Wage earnings & pa\_hi & Difference (Non-ag productive assets above 75 PPP minus Non-ag productive assets at or below 75) & 4828 & -208.137000 & 112.794000 & -429.214000 & 12.940000 &  & 0.065000 \\
+Wage earnings & age\_hi & Respondent over 60 & 1217 & 21.751000 & 33.380000 & -43.674000 & 87.177000 & 69.134000 &  \\
+Wage earnings & age\_hi & Respondent 60 or under & 3611 & 73.013000 & 79.856000 & -83.504000 & 229.531000 & 48.240000 &  \\
+Wage earnings & age\_hi & Difference (Respondent over 60 minus Respondent 60 or under) & 4828 & -51.262000 & 85.203000 & -218.260000 & 115.736000 &  & 0.547000 \\
+Wage earnings & agprod\_hi & Farm capital above median & 2413 & 89.565000 & 105.411000 & -117.040000 & 296.171000 & 96.580000 &  \\
+Wage earnings & agprod\_hi & Farm capital at or below median & 2415 & 30.642000 & 52.207000 & -71.683000 & 132.968000 & 10.469000 &  \\
+Wage earnings & agprod\_hi & Difference (Farm capital above median minus Farm capital at or below median) & 4828 & 58.923000 & 113.769000 & -164.064000 & 281.911000 &  & 0.605000 \\
+Wage earnings & assets\_hi & Total assets above median & 2411 & 76.301000 & 107.832000 & -135.049000 & 287.651000 & 84.902000 &  \\
+Wage earnings & assets\_hi & Total assets at or below median & 2417 & 43.923000 & 47.807000 & -49.779000 & 137.624000 & 22.189000 &  \\
+Wage earnings & assets\_hi & Difference (Total assets above median minus Total assets at or below median) & 4828 & 32.378000 & 114.302000 & -191.654000 & 256.411000 &  & 0.777000 \\
+Wage earnings & joint & All split dummies in one regression, partial F (p) & 4828 &  &  &  &  &  & 0.479000 \\
+Wage earnings & joint & Joint slope, mkt\_hi & 4828 & -37.444000 & 120.777000 & -274.167000 & 199.280000 &  & 0.757000 \\
+Wage earnings & joint & Joint slope, emp\_bl & 4828 & 33.746000 & 104.129000 & -170.347000 & 237.839000 &  & 0.746000 \\
+Wage earnings & joint & Joint slope, elig\_ctrl & 4828 & -145.952000 & 151.082000 & -442.073000 & 150.169000 &  & 0.334000 \\
+Wage earnings & joint & Joint slope, inel\_trt & 4828 & -193.836000 & 205.483000 & -596.582000 & 208.910000 &  & 0.346000 \\
+Wage earnings & joint & Joint slope, stu\_hi & 4828 & 146.107000 & 208.132000 & -261.832000 & 554.047000 &  & 0.483000 \\
+Wage earnings & joint & Joint slope, hh\_hi & 4828 & -277.835000 & 225.375000 & -719.571000 & 163.901000 &  & 0.218000 \\
+Wage earnings & joint & Joint slope, pa\_hi & 4828 & -284.565000 & 152.258000 & -582.990000 & 13.860000 &  & 0.062000 \\
+Wage earnings & joint & Joint slope, age\_hi & 4828 & -159.446000 & 148.500000 & -450.506000 & 131.614000 &  & 0.283000 \\
+Wage earnings & joint & Joint slope, agprod\_hi & 4828 & 87.851000 & 128.933000 & -164.857000 & 340.558000 &  & 0.496000 \\
+Wage earnings & joint & Joint slope, assets\_hi & 4828 & 113.307000 & 153.805000 & -188.151000 & 414.764000 &  & 0.461000 \\
+Any wage earnings & mkt\_hi & Market access above median & 2412 & 0.011000 & 0.033000 & -0.054000 & 0.077000 & 0.022000 &  \\
+Any wage earnings & mkt\_hi & Market access below median & 2416 & 0.106000 & 0.034000 & 0.040000 & 0.173000 & 0.062000 &  \\
+Any wage earnings & mkt\_hi & Difference (Market access above median minus Market access below median) & 4828 & -0.095000 & 0.048000 & -0.188000 & -0.002000 &  & 0.046000 \\
+Any wage earnings & emp\_bl & Wage-employed at baseline & 1328 & 0.089000 & 0.039000 & 0.013000 & 0.165000 & 0.042000 &  \\
+Any wage earnings & emp\_bl & Not wage-employed & 3500 & 0.048000 & 0.028000 & -0.007000 & 0.102000 & 0.042000 &  \\
+Any wage earnings & emp\_bl & Difference (Wage-employed at baseline minus Not wage-employed) & 4828 & 0.041000 & 0.045000 & -0.046000 & 0.129000 &  & 0.356000 \\
+Any wage earnings & elig\_ctrl & Eligible, control village & 2374 & 0.072000 & 0.029000 & 0.014000 & 0.129000 & 0.041000 &  \\
+Any wage earnings & elig\_ctrl & Ineligible & 2454 & 0.047000 & 0.034000 & -0.020000 & 0.113000 & 0.043000 &  \\
+Any wage earnings & elig\_ctrl & Difference (Eligible, control village minus Ineligible) & 4828 & 0.025000 & 0.042000 & -0.057000 & 0.107000 &  & 0.550000 \\
+Any wage earnings & inel\_trt & Ineligible, treated village & 1235 & -0.017000 & 0.051000 & -0.117000 & 0.083000 & 0.041000 &  \\
+Any wage earnings & inel\_trt & Other non-recipients & 3593 & 0.085000 & 0.027000 & 0.033000 & 0.138000 & 0.042000 &  \\
+Any wage earnings & inel\_trt & Difference (Ineligible, treated village minus Other non-recipients) & 4828 & -0.102000 & 0.058000 & -0.215000 & 0.011000 &  & 0.076000 \\
+Any wage earnings & stu\_hi & Students above median (2 or more) & 2397 & 0.014000 & 0.035000 & -0.054000 & 0.082000 & 0.035000 &  \\
+Any wage earnings & stu\_hi & Students at or below median & 2431 & 0.104000 & 0.034000 & 0.036000 & 0.171000 & 0.049000 &  \\
+Any wage earnings & stu\_hi & Difference (Students above median (2 or more) minus Students at or below median) & 4828 & -0.090000 & 0.050000 & -0.188000 & 0.009000 &  & 0.073000 \\
+Any wage earnings & hh\_hi & Household size above median & 2144 & 0.024000 & 0.034000 & -0.042000 & 0.089000 & 0.038000 &  \\
+Any wage earnings & hh\_hi & Household size at or below median & 2684 & 0.087000 & 0.028000 & 0.031000 & 0.143000 & 0.046000 &  \\
+Any wage earnings & hh\_hi & Difference (Household size above median minus Household size at or below median) & 4828 & -0.063000 & 0.039000 & -0.140000 & 0.013000 &  & 0.106000 \\
+Any wage earnings & pa\_hi & Non-ag productive assets above 75 PPP & 2239 & 0.050000 & 0.032000 & -0.012000 & 0.112000 & 0.051000 &  \\
+Any wage earnings & pa\_hi & Non-ag productive assets at or below 75 & 2589 & 0.067000 & 0.032000 & 0.003000 & 0.130000 & 0.035000 &  \\
+Any wage earnings & pa\_hi & Difference (Non-ag productive assets above 75 PPP minus Non-ag productive assets at or below 75) & 4828 & -0.017000 & 0.043000 & -0.101000 & 0.068000 &  & 0.699000 \\
+Any wage earnings & age\_hi & Respondent over 60 & 1217 & 0.031000 & 0.036000 & -0.039000 & 0.101000 & 0.042000 &  \\
+Any wage earnings & age\_hi & Respondent 60 or under & 3611 & 0.068000 & 0.028000 & 0.014000 & 0.123000 & 0.042000 &  \\
+Any wage earnings & age\_hi & Difference (Respondent over 60 minus Respondent 60 or under) & 4828 & -0.037000 & 0.042000 & -0.119000 & 0.045000 &  & 0.379000 \\
+Any wage earnings & agprod\_hi & Farm capital above median & 2413 & 0.058000 & 0.034000 & -0.008000 & 0.125000 & 0.049000 &  \\
+Any wage earnings & agprod\_hi & Farm capital at or below median & 2415 & 0.060000 & 0.029000 & 0.003000 & 0.116000 & 0.036000 &  \\
+Any wage earnings & agprod\_hi & Difference (Farm capital above median minus Farm capital at or below median) & 4828 & -0.002000 & 0.041000 & -0.082000 & 0.079000 &  & 0.968000 \\
+Any wage earnings & assets\_hi & Total assets above median & 2411 & 0.068000 & 0.029000 & 0.011000 & 0.125000 & 0.050000 &  \\
+Any wage earnings & assets\_hi & Total assets at or below median & 2417 & 0.050000 & 0.032000 & -0.012000 & 0.112000 & 0.034000 &  \\
+Any wage earnings & assets\_hi & Difference (Total assets above median minus Total assets at or below median) & 4828 & 0.018000 & 0.038000 & -0.055000 & 0.092000 &  & 0.626000 \\
+Any wage earnings & joint & All split dummies in one regression, partial F (p) & 4828 &  &  &  &  &  & 0.185000 \\
+Any wage earnings & joint & Joint slope, mkt\_hi & 4828 & -0.091000 & 0.047000 & -0.183000 & 0.001000 &  & 0.053000 \\
+Any wage earnings & joint & Joint slope, emp\_bl & 4828 & 0.040000 & 0.049000 & -0.056000 & 0.136000 &  & 0.414000 \\
+Any wage earnings & joint & Joint slope, elig\_ctrl & 4828 & -0.055000 & 0.053000 & -0.160000 & 0.049000 &  & 0.300000 \\
+Any wage earnings & joint & Joint slope, inel\_trt & 4828 & -0.122000 & 0.066000 & -0.251000 & 0.008000 &  & 0.065000 \\
+Any wage earnings & joint & Joint slope, stu\_hi & 4828 & -0.095000 & 0.066000 & -0.224000 & 0.034000 &  & 0.150000 \\
+Any wage earnings & joint & Joint slope, hh\_hi & 4828 & -0.013000 & 0.053000 & -0.117000 & 0.091000 &  & 0.812000 \\
+Any wage earnings & joint & Joint slope, pa\_hi & 4828 & -0.028000 & 0.050000 & -0.126000 & 0.070000 &  & 0.575000 \\
+Any wage earnings & joint & Joint slope, age\_hi & 4828 & -0.062000 & 0.059000 & -0.177000 & 0.053000 &  & 0.291000 \\
+Any wage earnings & joint & Joint slope, agprod\_hi & 4828 & -0.008000 & 0.067000 & -0.140000 & 0.123000 &  & 0.902000 \\
+Any wage earnings & joint & Joint slope, assets\_hi & 4828 & 0.059000 & 0.066000 & -0.071000 & 0.188000 &  & 0.374000 \\
+\bottomrule
+\end{tabular}
+\end{table}

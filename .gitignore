@@ -1,0 +1,26 @@
+# raw data (Egger et al. 2022 replication package is not redistributed)
+*.dta
+data/
+**/data/**
+
+# bulky intermediate outputs the notebook writes (regenerate by running it)
+outputs/biased_sample.csv
+outputs/raw_output_benchmark.txt
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz

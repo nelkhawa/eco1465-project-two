@@ -1,0 +1,16 @@
+# Packages imported by project-two.ipynb (Python 3.12). Versions are not pinned except where the code needs a feature.
+pandas
+numpy
+matplotlib
+statsmodels
+scikit-learn
+networkx>=3.3
+ISLP
+dowhy
+lightgbm
+econml
+joblib
+linearmodels
+jupyter
+# optional: nearest-neighbour matching check in the Benchmark cell (skipped with a message if absent)
+causalinference

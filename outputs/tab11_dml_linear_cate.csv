@@ -1,0 +1,12 @@
+,Estimate,SE,p
+ATE (constant effect),131.13*,(69.24),0.058
+Dtil (constant part of tau),-491.49*,(287.53),0.087
+"Dtil x market access (100,000s)",161.16**,(71.36),0.024
+Dtil x wage-employed at baseline,30.35,(154.10),0.844
+"Dtil x agricultural productive assets (1,000 PPP)",-156.33,(101.41),0.123
+Dtil x eligible,-28.10,(161.74),0.862
+Dtil x own-village treated,99.83,(189.87),0.599
+Dtil x number of students,58.62,(41.40),0.157
+"Dtil x non-ag productive assets (1,000 PPP)",-222.77,(223.56),0.319
+"Partial F, interaction slopes jointly zero (p)",0.122,,
+N,"4,820",,

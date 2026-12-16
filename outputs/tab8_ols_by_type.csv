@@ -1,0 +1,7 @@
+,consumption,wage earnings
+"Eligible, control village",91.8 (83.2),0.6 (50.0)
+"Ineligible, control village",114.8 (145.1),161.3 (97.7)
+"Ineligible, treated village",209.9 (113.8),38.6 (81.5)
+Partial F (interactions = 0),0.38,1.27
+p,0.683,0.281
+N,"4,820","4,828"

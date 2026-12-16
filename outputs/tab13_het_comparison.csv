@@ -1,0 +1,26 @@
+,S-learner,T-learner,X-learner,Linear DML,Non-linear DML,"Causal forest, tau(x)","Causal forest, DR scores"
+ATE,35.6,142.32,111.87,131.13,150.14,112.78,147.92
+SE,36.08,62.96,66.38,69.24,95.77,148.84,73.74
+CATE sd,55.3,741.55,583.2,232.41,812.01,141.69,
+Share CATE > 0,0.92,0.57,0.59,0.71,0.57,0.75,
+Market access above median,41.03,232.97,211.83,248.25,323.19,201.75,390.14
+Market access below median,30.16,51.75,11.99,-18.56,-22.76,23.89,-94.1
+Wage-employed at baseline,31.48,135.0,67.4,160.72,173.43,118.69,130.47
+Not wage-employed,37.16,145.1,128.74,97.36,141.31,110.54,154.54
+"Eligible, control village",36.25,135.92,102.02,96.87,155.13,109.64,213.74
+Ineligible,34.96,148.53,121.42,132.17,145.3,115.83,84.09
+"Ineligible, treated village",33.69,189.76,135.11,187.32,153.89,122.81,253.01
+Other non-recipients,36.25,126.02,103.88,89.86,148.86,109.34,111.79
+Students above median (2 or more),39.09,270.53,203.9,185.05,308.18,144.55,356.39
+Students at or below median,32.15,15.7,20.97,45.4,-5.94,81.41,-57.97
+Household size above median,43.27,263.78,209.56,175.86,249.46,140.63,287.29
+Household size at or below median,29.46,45.18,33.72,65.94,70.7,90.51,36.44
+Non-ag productive assets above 75 PPP,35.74,195.87,141.44,71.36,184.88,140.89,115.49
+Non-ag productive assets at or below 75,35.47,96.03,86.3,152.34,120.11,88.48,175.96
+Respondent over 60,31.31,95.99,61.86,90.23,70.94,87.48,122.06
+Respondent 60 or under,37.03,157.91,128.68,123.05,176.78,121.29,156.62
+Farm capital above median,34.37,119.73,76.74,62.68,159.14,115.43,83.34
+Farm capital at or below median,36.82,164.88,146.94,166.81,141.16,110.14,212.39
+Total assets above median,33.86,121.98,82.28,63.37,193.83,124.96,48.44
+Total assets at or below median,37.33,162.6,141.36,166.03,106.6,100.65,247.07
+"OLS estimate, Section 4.1",134.45,,,,,,

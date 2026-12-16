@@ -1,0 +1,6 @@
+group,mean consumption (PPP),transfer / consumption
+recipient,2843.261,0.658
+eligible_control,2532.202,0.739
+ineligible_control,2631.699,0.711
+ineligible_treated,2808.615,0.666
+all non-recipients,2628.547,0.712

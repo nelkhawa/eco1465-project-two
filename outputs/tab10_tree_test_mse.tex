@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Test-set mean squared error for endline consumption (PPP), non-recipients observed at baseline, 70/30 split (train N = 3374, test N = 1446), 51 predictors (45 baseline covariates, market access, D and the four design variables). Share of null = test MSE over the MSE of predicting the training mean (3,659,240). S.E. is the standard error of the test MSE. OOB = out-of-bag.}
+\label{tab:tree_mse}
+\begin{tabular}{lrrrrr}
+\toprule
+ & Test MSE & S.E. & Share of null MSE & Test R2 & OOB R2 \\
+\midrule
+OLS, same 51 predictors & 2823452.055000 & 182968.268000 & 0.772000 & 0.225000 & NaN \\
+tree, depth 3 & 3443951.713000 & 237341.861000 & 0.941000 & 0.055000 & NaN \\
+tree, depth 3, CV-pruned & 3272575.231000 & 219356.702000 & 0.894000 & 0.102000 & NaN \\
+tree, grown then CV-pruned & 3214067.922000 & 210698.518000 & 0.878000 & 0.118000 & NaN \\
+bagging, 500 trees, m = 51 & 2885229.283000 & 181073.695000 & 0.788000 & 0.208000 & 0.226000 \\
+random forest, 500 trees, m = 17 & 2860165.805000 & 181448.091000 & 0.782000 & 0.215000 & 0.236000 \\
+boosting, 1,000 trees, lr 0.01, depth 3 & 2853860.435000 & 187351.034000 & 0.780000 & 0.217000 & NaN \\
+\bottomrule
+\end{tabular}
+\end{table}

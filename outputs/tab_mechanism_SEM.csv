@@ -1,0 +1,15 @@
+row,D (binary),Z (continuous),predicted sign,met?,N
+Reduced form: log hourly wage on D (pi_wD),0.020 (0.070),0.246* (0.142),+,sign only,572
+Reduced form: log hourly wage on S (pi_wS),-0.139 (0.313),-0.146 (0.311),-,sign only,572
+Reduced form: weekly hours on D (pi_hD),1.991* (1.019),5.429** (2.167),+,yes,653
+Reduced form: weekly hours on S (pi_hS),4.097 (3.835),4.176 (3.847),+,sign only,653
+Reduced form: any-wage share on D,0.053*** (0.019),0.093** (0.044),+,yes,653
+First-stage F: D in the log-wage first stage (identifies supply),0.08 (p=0.772),3.01 (p=0.083),,,572
+First-stage F: S in the hours first stage (identifies wage eq.),1.43 (p=0.232),1.43 (p=0.231),,,572
+"Supply [S], 2SLS: a1, hours on log wage (IV = D)",113.181 (400.624),25.424 (17.529),+,sign only,572
+"Wage [W], 2SLS: c, log wage on hours (IV = S)",-0.028 (0.064),-0.029 (0.064),-,sign only,572
+"Wage [W], 2SLS: d, log wage on D holding hours fixed",0.083 (0.167),0.427 (0.430),+,sign only,572
+Reduced form: non-farm enterprise profit on D,5.182 (83.387),-32.228 (179.475),0,yes (flat),646
+Household: weekly hours on D x eligible (sellers minus buyers),0.724 (1.710),-0.165 (3.517),+,sign only,4816
+Household: any-wage share on D x eligible (sellers minus buyers),0.052 (0.034),0.073 (0.069),+,sign only,4828
+Household: consumption (PPP) on D x eligible (sellers minus buyers),-29.404 (123.073),-438.819* (251.044),+,no,4820

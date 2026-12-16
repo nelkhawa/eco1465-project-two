@@ -1,0 +1,41 @@
+outcome,split,N_above,D_below,D_below_se,interaction,se,p
+consumption,Market access above median,2409,-30.896,90.481,294.291,118.173,0.013
+consumption,Wage-employed at baseline,1326,126.409,73.601,31.695,125.678,0.801
+consumption,"Eligible, control village",2373,168.532,91.897,-75.263,110.134,0.494
+consumption,"Ineligible, treated village",1233,99.62,81.444,110.217,134.631,0.413
+consumption,Students above median (2 or more),2395,-33.655,75.01,334.724,115.598,0.004
+consumption,Household size above median,2142,40.99,77.972,209.976,118.297,0.076
+consumption,Non-ag productive assets above 75 PPP,2235,44.225,76.587,203.587,122.167,0.096
+consumption,Respondent over 60,1213,147.707,78.439,-64.493,118.816,0.587
+consumption,Farm capital above median,2408,130.516,79.304,7.23,110.14,0.948
+consumption,Total assets above median,2406,142.221,77.193,-11.511,110.765,0.917
+consumption per capita,Market access above median,2409,-12.203,33.694,67.445,44.285,0.128
+consumption per capita,Wage-employed at baseline,1326,10.859,26.128,62.993,50.534,0.213
+consumption per capita,"Eligible, control village",2373,20.817,31.565,13.317,42.056,0.752
+consumption per capita,"Ineligible, treated village",1233,20.869,30.049,18.916,47.346,0.69
+consumption per capita,Students above median (2 or more),2395,-44.375,33.101,138.364,38.696,0.0
+consumption per capita,Household size above median,2142,-19.081,33.106,104.591,39.515,0.008
+consumption per capita,Non-ag productive assets above 75 PPP,2235,15.036,30.697,27.571,43.985,0.531
+consumption per capita,Respondent over 60,1213,20.66,28.446,20.881,53.518,0.696
+consumption per capita,Farm capital above median,2408,23.364,33.525,6.838,42.625,0.873
+consumption per capita,Total assets above median,2406,63.65,33.33,-72.325,43.019,0.093
+any wage,Market access above median,2412,0.083,0.026,-0.069,0.033,0.036
+any wage,Wage-employed at baseline,1328,0.033,0.02,0.046,0.034,0.171
+any wage,"Eligible, control village",2374,0.022,0.023,0.049,0.033,0.138
+any wage,"Ineligible, treated village",1235,0.062,0.021,-0.057,0.035,0.103
+any wage,Students above median (2 or more),2397,0.054,0.023,-0.02,0.031,0.515
+any wage,Household size above median,2144,0.049,0.022,-0.01,0.032,0.763
+any wage,Non-ag productive assets above 75 PPP,2239,0.041,0.023,0.006,0.029,0.829
+any wage,Respondent over 60,1217,0.061,0.021,-0.073,0.035,0.038
+any wage,Farm capital above median,2413,0.046,0.024,-0.002,0.03,0.944
+any wage,Total assets above median,2411,0.042,0.024,0.006,0.029,0.841
+hours employed,Market access above median,2405,1.213,1.226,0.779,1.651,0.637
+hours employed,Wage-employed at baseline,1326,1.232,1.025,1.631,2.132,0.444
+hours employed,"Eligible, control village",2370,1.279,1.217,0.81,1.61,0.615
+hours employed,"Ineligible, treated village",1232,2.219,1.108,-1.817,1.797,0.312
+hours employed,Students above median (2 or more),2391,3.126,1.296,-2.967,1.702,0.081
+hours employed,Household size above median,2139,2.675,1.223,-2.429,1.714,0.156
+hours employed,Non-ag productive assets above 75 PPP,2231,2.406,1.115,-1.597,1.667,0.338
+hours employed,Respondent over 60,1213,2.079,1.11,-1.717,1.699,0.312
+hours employed,Farm capital above median,2406,2.581,1.176,-1.812,1.512,0.231
+hours employed,Total assets above median,2403,3.104,1.168,-2.932,1.529,0.055

@@ -1,0 +1,4 @@
+specification,tau,se,controls,N,R2
+design only,134.1*,(80.4),0,4820,0.005
+design + LASSO union (PDS),132.3*,(68.6),40,4820,0.27
+design + all covariates,134.5*,(68.8),46,4820,0.271

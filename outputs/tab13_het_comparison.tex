@@ -1,0 +1,35 @@
+\begin{table}
+\caption{Heterogeneity across learners, consumption, full experimental sample (N = 4,820), D = 1 if Z > 0.655, USD PPP per year. S-, T-, X-learner: LightGBM base learners (300 trees, depth 3), out-of-fold CATEs, village-bootstrap SE of the ATE (50 draws). Linear DML: LASSO and L1-logit nuisances, village-clustered SE. Non-linear DML: LightGBM nuisances, weighted LightGBM final stage, village-bootstrap SE. Causal forest: 500 honest trees, SE from the forest's ATE interval; DR scores with village-clustered SE. Rows 5 on: mean CATE, or mean DR score, in each pre-named group. All learners use the same 50 features and the same five cross-fitting folds, seed 1465.}
+\label{tab:het_comparison}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & S-learner & T-learner & X-learner & Linear DML & Non-linear DML & Causal forest, tau(x) & Causal forest, DR scores \\
+\midrule
+ATE & 35.600000 & 142.320000 & 111.870000 & 131.130000 & 150.140000 & 112.780000 & 147.920000 \\
+SE & 36.080000 & 62.960000 & 66.380000 & 69.240000 & 95.770000 & 148.840000 & 73.740000 \\
+CATE sd & 55.300000 & 741.550000 & 583.200000 & 232.410000 & 812.010000 & 141.690000 &  \\
+Share CATE > 0 & 0.920000 & 0.570000 & 0.590000 & 0.710000 & 0.570000 & 0.750000 &  \\
+Market access above median & 41.030000 & 232.970000 & 211.830000 & 248.250000 & 323.190000 & 201.750000 & 390.140000 \\
+Market access below median & 30.160000 & 51.750000 & 11.990000 & -18.560000 & -22.760000 & 23.890000 & -94.100000 \\
+Wage-employed at baseline & 31.480000 & 135.000000 & 67.400000 & 160.720000 & 173.430000 & 118.690000 & 130.470000 \\
+Not wage-employed & 37.160000 & 145.100000 & 128.740000 & 97.360000 & 141.310000 & 110.540000 & 154.540000 \\
+Eligible, control village & 36.250000 & 135.920000 & 102.020000 & 96.870000 & 155.130000 & 109.640000 & 213.740000 \\
+Ineligible & 34.960000 & 148.530000 & 121.420000 & 132.170000 & 145.300000 & 115.830000 & 84.090000 \\
+Ineligible, treated village & 33.690000 & 189.760000 & 135.110000 & 187.320000 & 153.890000 & 122.810000 & 253.010000 \\
+Other non-recipients & 36.250000 & 126.020000 & 103.880000 & 89.860000 & 148.860000 & 109.340000 & 111.790000 \\
+Students above median (2 or more) & 39.090000 & 270.530000 & 203.900000 & 185.050000 & 308.180000 & 144.550000 & 356.390000 \\
+Students at or below median & 32.150000 & 15.700000 & 20.970000 & 45.400000 & -5.940000 & 81.410000 & -57.970000 \\
+Household size above median & 43.270000 & 263.780000 & 209.560000 & 175.860000 & 249.460000 & 140.630000 & 287.290000 \\
+Household size at or below median & 29.460000 & 45.180000 & 33.720000 & 65.940000 & 70.700000 & 90.510000 & 36.440000 \\
+Non-ag productive assets above 75 PPP & 35.740000 & 195.870000 & 141.440000 & 71.360000 & 184.880000 & 140.890000 & 115.490000 \\
+Non-ag productive assets at or below 75 & 35.470000 & 96.030000 & 86.300000 & 152.340000 & 120.110000 & 88.480000 & 175.960000 \\
+Respondent over 60 & 31.310000 & 95.990000 & 61.860000 & 90.230000 & 70.940000 & 87.480000 & 122.060000 \\
+Respondent 60 or under & 37.030000 & 157.910000 & 128.680000 & 123.050000 & 176.780000 & 121.290000 & 156.620000 \\
+Farm capital above median & 34.370000 & 119.730000 & 76.740000 & 62.680000 & 159.140000 & 115.430000 & 83.340000 \\
+Farm capital at or below median & 36.820000 & 164.880000 & 146.940000 & 166.810000 & 141.160000 & 110.140000 & 212.390000 \\
+Total assets above median & 33.860000 & 121.980000 & 82.280000 & 63.370000 & 193.830000 & 124.960000 & 48.440000 \\
+Total assets at or below median & 37.330000 & 162.600000 & 141.360000 & 166.030000 & 106.600000 & 100.650000 & 247.070000 \\
+OLS estimate, Section 4.1 & 134.450000 &  &  &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

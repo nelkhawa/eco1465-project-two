@@ -1,0 +1,11 @@
+Estimator,Estimate,95% CI,Width,Gap to benchmark,Sample,C included
+"Benchmark, OLS with the conditioning set",134.5,"[5.5, 267.5]",262.0,,"full (N = 4,820)",yes
+"Naive OLS, cons on D",709.2,"[503.0, 915.3]",412.3,+574.7,"biased (N = 2,417)",no
+"IPW, Hajek, e(C, design, market access)",158.1,"[-31.1, 417.3]",448.4,+23.6,biased,yes
+"Doubly robust, logit + OLS",165.5,"[-81.1, 453.9]",534.9,+31.0,biased,yes
+"Doubly robust, logit + LightGBM, cross-fitted",158.3,"[-74.7, 391.2]",465.9,+23.8,biased,yes
+"Doubly robust, logit + OLS, C hidden",177.8,"[-62.7, 447.4]",510.1,+43.4,biased,no
+"Doubly robust, logit + LightGBM, C hidden",156.3,"[-78.8, 391.5]",470.4,+21.9,biased,no
+Linear DML,246.0,"[33.4, 458.7]",425.3,+111.6,biased,yes
+Non-linear DML,332.7,"[145.8, 604.3]",458.5,+198.2,biased,yes
+"Causal forest, ATE",89.6,"[-310.7, 489.9]",800.6,-44.9,biased,yes

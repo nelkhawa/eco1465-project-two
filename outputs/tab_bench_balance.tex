@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Balance by exposure, full experimental sample (N = 4,820), biased sample (N = 2,417, Recipe B on nstudents, gamma = 1.0, alpha = 0.0, seed 1465) and the biased sample weighted by the inverse propensity weights (logit of D on standardized nstudents and the design parents of D). Means by group and the normalized difference.}
+\label{tab:tab_bench_balance}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{r}{full sample} & \multicolumn{3}{r}{biased sample} & \multicolumn{3}{r}{biased sample, IPW weighted} \\
+ & control & treated & norm. diff. & control & treated & norm. diff. & control & treated & norm. diff. \\
+\midrule
+nstudents (S) & 1.78 & 1.86 & 0.05 & 1.07 & 2.64 & 0.96 & 1.51 & 1.46 & -0.03 \\
+wage earnings at baseline (PPP) & 105.31 & 99.56 & -0.02 & 91.26 & 89.07 & -0.01 & 92.31 & 87.64 & -0.02 \\
+years of education & 5.73 & 5.73 & 0.00 & 5.48 & 5.89 & 0.10 & 5.62 & 5.56 & -0.01 \\
+total assets at baseline (PPP) & 899.28 & 884.08 & -0.01 & 795.17 & 974.31 & 0.14 & 821.38 & 872.59 & 0.04 \\
+wage-employed at baseline & 0.28 & 0.25 & -0.06 & 0.27 & 0.27 & -0.02 & 0.28 & 0.22 & -0.12 \\
+N & 3618.00 & 1202.00 & NaN & 1839.00 & 578.00 & NaN & 1839.00 & 578.00 & NaN \\
+\bottomrule
+\end{tabular}
+\end{table}

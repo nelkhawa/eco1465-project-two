@@ -1,0 +1,20 @@
+\begin{table}
+\caption{The Benchmark Exercise. ATE of high exposure (D = 1 if Z > 0.655) on non-recipient consumption, PPP USD per year. Row 1 is the Table 7 consumption coefficient on the full experimental sample (N = 4,820); every other row is estimated on the biased sample (N = 2,417, Recipe B on standardized nstudents with gamma = 1.0, alpha = 0.0, seed 1465). Every estimator with C included conditions on the saturation arm, own-village treatment, eligibility, eligible density, market access and the 45 baseline covariates; the C hidden rows drop nstudents. CIs: village bootstrap (benchmark, IPW, DR logit + OLS, non-linear DML), village-clustered standard errors (naive, DR LightGBM, linear DML), the forest's ate_interval. Nuisance models: LightGBM with 300 trees of depth 3, 5-fold cross-fitting, seed 1465.}
+\label{tab:tab_bench_table}
+\begin{tabular}{lrlrlll}
+\toprule
+Estimator & Estimate & 95\% CI & Width & Gap to benchmark & Sample & C included \\
+\midrule
+Benchmark, OLS with the conditioning set & 134.50 & [5.5, 267.5] & 262.00 &  & full (N = 4,820) & yes \\
+Naive OLS, cons on D & 709.20 & [503.0, 915.3] & 412.30 & +574.7 & biased (N = 2,417) & no \\
+IPW, Hajek, e(C, design, market access) & 158.10 & [-31.1, 417.3] & 448.40 & +23.6 & biased & yes \\
+Doubly robust, logit + OLS & 165.50 & [-81.1, 453.9] & 534.90 & +31.0 & biased & yes \\
+Doubly robust, logit + LightGBM, cross-fitted & 158.30 & [-74.7, 391.2] & 465.90 & +23.8 & biased & yes \\
+Doubly robust, logit + OLS, C hidden & 177.80 & [-62.7, 447.4] & 510.10 & +43.4 & biased & no \\
+Doubly robust, logit + LightGBM, C hidden & 156.30 & [-78.8, 391.5] & 470.40 & +21.9 & biased & no \\
+Linear DML & 246.00 & [33.4, 458.7] & 425.30 & +111.6 & biased & yes \\
+Non-linear DML & 332.70 & [145.8, 604.3] & 458.50 & +198.2 & biased & yes \\
+Causal forest, ATE & 89.60 & [-310.7, 489.9] & 800.60 & -44.9 & biased & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

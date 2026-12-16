@@ -1,0 +1,5 @@
+,coefficient on standardized C,SE (village-clustered),sample,N
+gamma chosen in Recipe B,1.0,,,
+logit of D on C,1.083,0.063,biased,2417
+"logit of D on C, the design parents of D and market access",1.069,0.072,biased,2417
+"same logit, full experimental sample",0.009,0.04,full,4820

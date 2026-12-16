@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Calibration of the causal forest, consumption, full experimental sample (N = 4,820). Rows 1-2: OLS of the doubly robust score on the demeaned out-of-bag forecast; a slope near one means the forest's heterogeneity is calibrated, near zero that the spread is noise. Rows 3-4: mean score in the bottom and top quartiles of the out-of-bag forecast and their difference. Village-clustered SEs.}
+\label{tab:cf_cal}
+\begin{tabular}{lrrr}
+\toprule
+ & Estimate & SE & p \\
+\midrule
+Mean forecast (ATE from the scores) & 147.919000 & 73.119000 & 0.043000 \\
+Differential forecast (1 = calibrated heterogeneity) & 1.152000 & 0.523000 & 0.027000 \\
+Bottom quartile of out-of-bag tau, mean score & -105.828000 & 141.960000 & 0.456000 \\
+Top minus bottom quartile & 431.101000 & 226.978000 & 0.058000 \\
+\bottomrule
+\end{tabular}
+\end{table}

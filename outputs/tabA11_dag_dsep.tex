@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Back-door criterion by d-separation on the paper's DAG: whether each conditioning set blocks every back-door path from D to Y and contains no descendant of D}
+\label{tab:dag_dsep}
+\begin{tabular}{lrlr}
+\toprule
+ & blocks\_all\_backdoor\_paths & descendants\_of\_D\_in\_set & satisfies\_backdoor\_criterion \\
+conditioning_set &  &  &  \\
+\midrule
+nothing & False & none & False \\
+S & False & none & False \\
+S, T & False & none & False \\
+S, T, G & True & none & True \\
+S, T, G, A & True & none & True \\
+S, T, G, E, X1, X2, X3 & True & none & True \\
+S, T, G, W (equilibrium wage and hours) & True & W & False \\
+S, T, G, V (endline village outcomes) & True & V & False \\
+\bottomrule
+\end{tabular}
+\end{table}

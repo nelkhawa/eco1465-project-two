@@ -1,0 +1,4 @@
+conditioning set,F (45 covariates),p,R2,N
+(1) eligibility,1.92,0.0004,0.026,4828
+(2) + arm + own-village,1.81,0.0012,0.216,4828
+(3) + geography,1.7,0.0036,0.224,4828

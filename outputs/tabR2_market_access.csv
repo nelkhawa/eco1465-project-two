@@ -1,0 +1,13 @@
+specification,consumption: D x market access,"consumption: p, market access",any wage: D x market access,"any wage: p, market access",consumption: D x students,"consumption: p, students",any wage: D x students,"any wage: p, students"
+"Main: D = 1{Z > 0.655}, top quartile",294.3 (118.2),0.013,-0.069 (0.033),0.036,334.7 (115.6),0.004,-0.020 (0.031),0.515
+Median split: D = 1{Z > 0.517},189.3 (102.4),0.065,0.004 (0.030),0.903,297.3 (93.8),0.002,-0.016 (0.027),0.546
+Threshold 0.60,208.1 (110.1),0.059,-0.032 (0.030),0.292,294.7 (101.1),0.004,-0.021 (0.027),0.443
+Threshold 0.70,414.3 (131.9),0.002,-0.052 (0.037),0.155,316.8 (132.0),0.016,-0.045 (0.033),0.173
+Continuous Z (per unit share),710.6 (247.5),0.004,-0.079 (0.073),0.277,795.5 (226.9),0.0,-0.056 (0.063),0.379
+Radius 4 km: top quartile of the 0 to 4 km share,48.5 (124.5),0.697,-0.016 (0.035),0.64,156.1 (124.0),0.208,-0.102 (0.033),0.002
+Radius 6 km: top quartile of the 0 to 6 km share,-35.0 (127.2),0.783,-0.055 (0.036),0.121,-127.1 (112.3),0.258,-0.000 (0.030),0.995
+"All 5,509 non-recipients, design and geography only",147.9 (144.1),0.305,-0.058 (0.032),0.073,249.1 (129.8),0.055,-0.022 (0.032),0.484
+Endline survey weights (hhweight_EL),246.0 (152.1),0.106,-0.108 (0.039),0.006,264.0 (152.3),0.083,-0.049 (0.040),0.217
+Standard errors clustered by sublocation (84),294.3 (122.3),0.016,-0.069 (0.033),0.036,334.7 (97.2),0.001,-0.020 (0.033),0.539
+"Own-village-inclusive share, top quartile",393.8 (124.4),0.002,-0.064 (0.033),0.056,380.6 (116.7),0.001,-0.029 (0.031),0.341
+Sublocation fixed effects,170.5 (133.0),0.2,-0.057 (0.035),0.106,358.4 (116.4),0.002,-0.015 (0.030),0.63
