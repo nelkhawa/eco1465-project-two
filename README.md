@@ -6,24 +6,7 @@ Effects of Cash Transfers: Experimental Evidence from Kenya".
 
 ## Abstract
 
-Cash transfers reach people who never receive them. This paper asks what the spillover of a large
-unconditional transfer is on non-recipient households, why some gain more than others, and whether
-the spillover works through the labour market. I use the experimental data of Egger et al. (2022)
-and define exposure as the randomized share of eligible households in other villages within 2 km
-that were assigned to treatment, so high exposure is as good as random given the saturation arm and
-own-village treatment. I estimate the spillover with OLS, LASSO and post-double selection, tree
-ensembles, meta-learners, double machine learning and a causal forest, and test for heterogeneity
-over 45 baseline characteristics. High exposure raises non-recipient consumption by about 134 PPP
-per year, which is about 5 percent, and raises participation in wage work by 4.5 percentage points.
-The spillover does not differ by eligibility, the one split the original paper reports. It differs by
-market access. Households in connected villages gain about 390 PPP in consumption while households
-in isolated villages do not gain in consumption but are 10 percentage points more likely to enter
-wage work. Within a village, households with two or more students at baseline gain about 360 PPP and
-households with fewer gain nothing. I then write the village labour market down as a simultaneous
-equation system, a labour supply side for the households that sell labour and a demand side for the
-ones that hire it. The mechanism is one demand shift that lands in two markets. Households with only
-labour to sell enter wage work at a wage that barely moves, and households with output to sell
-consume more without any wage income.
+The direct effects of cash transfers on recipients are well established. The indirect effects, or spillovers, on non-recipients are less explored, and why spillovers benefit some non-recipients more than others is less explored still. Understanding these wider effects matters for any program that aims to maximize its benefits with limited resources. This paper asks what the spillover of a large unconditional transfer is on non-recipient households, why some gain more than others, and whether the spillover works through the labour market. I use the experimental data of Egger et al. (2022) and define exposure as the randomized share of eligible households in other villages within 2 km that were assigned to treatment, so high exposure is as good as random given the saturation arm and own-village treatment. I estimate the spillover with OLS, LASSO and post-double selection, tree ensembles, meta-learners, double machine learning and a causal forest, and test for heterogeneity over 45 baseline characteristics. High exposure raises non-recipient consumption by about 134 PPP per year, about 5 percent, and raises participation in wage work by 4.5 percentage points. The spillover does not differ by eligibility, the one division the original paper reports. It differs by market access and by household composition. Households in connected villages gain about 390 PPP in consumption, while households in isolated villages do not gain in consumption but are 10 percentage points more likely to enter wage work. Within a village, households with two or more students at baseline gain about 360 PPP and households with fewer gain nothing. I then write the village labour market down as a simultaneous equation system, a labour supply side for the households that sell labour and a demand side for the ones that hire it. The mechanism is one demand shift that lands in two markets. Households with only labour to sell enter wage work at a wage that barely moves, and households with output to sell consume more without any wage income. Both variables that divide the gain are observable before a transfer is paid, so where a program is placed decides what its neighbours get.
 
 ## Data
 
